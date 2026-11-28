@@ -1,10 +1,12 @@
-
++
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Portfolio | Web Developer</title>
+
+<title>Raj Developer | Raj Vashisth</title>
+<meta name="description" content="Raj Vashisth - Aspiring Web Developer. Explore my portfolio, skills and web development projects.">
 
 <style>
 * {
@@ -14,96 +16,116 @@
   scroll-behavior: smooth;
 }
 
+:root {
+  --bg: #080914;
+  --card: #111326;
+  --purple: #8b75ff;
+  --text: #ffffff;
+  --muted: #a5a8bd;
+}
+
 body {
-  background: #080b14;
-  color: #fff;
+  background: var(--bg);
+  color: var(--text);
   font-family: Arial, sans-serif;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
 nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 22px 8%;
-  background: #0d1220;
+  padding: 18px 8%;
+  background: rgba(12,13,30,0.96);
+  border-bottom: 1px solid #25243e;
   position: sticky;
   top: 0;
-  z-index: 10;
-  border-bottom: 1px solid #20283b;
+  z-index: 100;
 }
 
 .logo {
-  font-size: 23px;
+  font-size: 24px;
   font-weight: bold;
-  color: #8b7cff;
+  color: var(--purple);
+}
+
+nav .links {
+  display: flex;
+  gap: 25px;
 }
 
 nav a {
   color: #ddd;
   text-decoration: none;
-  margin-left: 22px;
   font-size: 14px;
+  transition: .3s;
 }
 
 nav a:hover {
-  color: #9b8cff;
+  color: var(--purple);
 }
 
 .hero {
-  min-height: 85vh;
+  min-height: 88vh;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
   text-align: center;
-  padding: 60px 20px;
-  background: radial-gradient(circle at top, #252052, #080b14 65%);
+  padding: 50px 20px;
+  background:
+    radial-gradient(ellipse at top, #30245d 0%, #111326 38%, #080914 75%);
 }
 
 .tag {
-  color: #a99cff;
-  border: 1px solid #6255a8;
-  padding: 7px 18px;
+  border: 1px solid var(--purple);
+  color: #c1b6ff;
+  padding: 7px 20px;
   border-radius: 30px;
+  font-size: 13px;
   margin-bottom: 25px;
 }
 
 .hero h1 {
-  font-size: clamp(38px, 7vw, 70px);
-  line-height: 1.15;
-  margin-bottom: 20px;
+  font-size: clamp(40px, 7vw, 76px);
+  line-height: 1.2;
+  margin-bottom: 12px;
 }
 
 .hero h1 span {
-  color: #9b8cff;
+  color: var(--purple);
+}
+
+.hero h2 {
+  font-size: 23px;
+  margin-bottom: 15px;
 }
 
 .hero p {
-  color: #b5bbca;
-  max-width: 600px;
-  margin-bottom: 30px;
+  max-width: 620px;
+  color: var(--muted);
+  margin-bottom: 28px;
 }
 
 .btn {
   display: inline-block;
-  background: #7965f5;
+  background: var(--purple);
   color: white;
-  text-decoration: none;
-  padding: 13px 25px;
+  padding: 12px 25px;
   border-radius: 8px;
+  text-decoration: none;
   margin: 7px;
   transition: .3s;
+  border: 1px solid var(--purple);
 }
 
 .btn:hover {
-  background: #6048dc;
-  transform: translateY(-3px);
+  transform: translateY(-4px);
+  box-shadow: 0 5px 25px #8b75ff55;
 }
 
-.btn-outline {
+.outline {
   background: transparent;
-  border: 1px solid #7965f5;
 }
 
 section {
@@ -112,19 +134,19 @@ section {
 
 .heading {
   text-align: center;
-  font-size: 34px;
+  font-size: 35px;
   margin-bottom: 35px;
 }
 
 .heading span {
-  color: #9b8cff;
+  color: var(--purple);
 }
 
 .about {
   max-width: 800px;
   margin: auto;
   text-align: center;
-  color: #b5bbca;
+  color: var(--muted);
   font-size: 17px;
 }
 
@@ -135,70 +157,103 @@ section {
 }
 
 .card {
-  background: #111827;
-  padding: 28px;
-  border: 1px solid #252e43;
+  background: var(--card);
+  border: 1px solid #292943;
   border-radius: 14px;
+  padding: 27px;
   transition: .3s;
 }
 
 .card:hover {
   transform: translateY(-7px);
-  border-color: #7965f5;
+  border-color: var(--purple);
+  box-shadow: 0 8px 25px #8b75ff20;
 }
 
 .card h3 {
-  color: #a99cff;
+  color: #ad9fff;
   margin-bottom: 12px;
 }
 
 .card p {
-  color: #adb5c7;
+  color: var(--muted);
   font-size: 14px;
+}
+
+.project-number {
+  font-size: 28px;
+  color: var(--purple);
+  margin-bottom: 10px;
 }
 
 .contact {
   text-align: center;
-  background: #101629;
+  background: #111326;
 }
 
 .contact p {
-  color: #b5bbca;
-  margin-bottom: 20px;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.email {
+  color: #b7aaff;
+  text-decoration: none;
 }
 
 footer {
-  padding: 25px;
   text-align: center;
-  color: #8991a4;
-  border-top: 1px solid #252e43;
-  font-size: 14px;
+  padding: 28px 15px;
+  border-top: 1px solid #292943;
+  color: var(--muted);
+  font-size: 13px;
 }
 
-@media(max-width: 600px) {
+footer span {
+  color: var(--purple);
+}
+
+@media(max-width: 650px) {
   nav {
-    padding: 18px 5%;
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px 5%;
+  }
+
+  nav .links {
+    gap: 13px;
     flex-wrap: wrap;
-    gap: 15px;
+    justify-content: center;
   }
 
   nav a {
-    margin-left: 9px;
     font-size: 12px;
   }
 
   section {
     padding: 65px 6%;
   }
+
+  .hero {
+    min-height: 80vh;
+  }
+
+  .heading {
+    font-size: 29px;
+  }
 }
+
 </style>
 </head>
 
 <body>
 
+<!-- NAVIGATION -->
+
 <nav>
-  <div class="logo">MyPortfolio.</div>
-  <div>
+  <div class="logo">Raj Developer.</div>
+
+  <div class="links">
     <a href="#home">Home</a>
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
@@ -207,95 +262,141 @@ footer {
   </div>
 </nav>
 
+<!-- HOME -->
+
 <header class="hero" id="home">
-  <div class="tag">Welcome to my portfolio</div>
 
-  <h1>Hello, I'm <span>Your Name</span></h1>
+  <div class="tag">Welcome to my digital world</div>
 
-  <h2>Web Designer & Developer</h2>
+  <h1>Hello, I'm <span>Raj Vashisth</span></h1>
+
+  <h2>Aspiring Web Developer</h2>
 
   <p>
-    I create modern, creative and responsive websites.
-    I love turning ideas into beautiful digital experiences.
+    I am passionate about web development and creating
+    modern, creative and user-friendly websites.
+    I love learning new technologies and turning ideas into reality.
   </p>
 
   <div>
     <a href="#projects" class="btn">Explore My Work</a>
-    <a href="#contact" class="btn btn-outline">Contact Me</a>
+    <a href="#contact" class="btn outline">Contact Me</a>
   </div>
+
 </header>
 
+<!-- ABOUT -->
+
 <section id="about">
+
   <h2 class="heading">About <span>Me</span></h2>
+
   <div class="about">
     <p>
-      I'm a passionate learner interested in web development
-      and modern website design. My goal is to build beautiful,
-      useful and user-friendly websites while improving my skills.
+      Hi! I'm Raj Vashisth, an aspiring web developer
+      interested in designing and building modern websites.
+
+      I am continuously learning HTML, CSS and JavaScript
+      to improve my development skills.
+
+      My goal is to create useful digital experiences
+      and eventually work with clients on real-world projects.
     </p>
   </div>
+
 </section>
 
+<!-- SKILLS -->
+
 <section id="skills">
+
   <h2 class="heading">My <span>Skills</span></h2>
 
   <div class="skills">
+
     <div class="card">
       <h3>HTML</h3>
-      <p>Building the structure of modern websites.</p>
+      <p>Learning to build the structure of modern websites.</p>
     </div>
 
     <div class="card">
       <h3>CSS</h3>
-      <p>Creating beautiful layouts, colors and designs.</p>
+      <p>Creating attractive layouts, colors and website designs.</p>
     </div>
 
     <div class="card">
       <h3>JavaScript</h3>
-      <p>Learning to make websites interactive.</p>
+      <p>Learning to make websites interactive and dynamic.</p>
     </div>
 
     <div class="card">
       <h3>Responsive Design</h3>
-      <p>Making websites work on mobile and desktop.</p>
+      <p>Building websites that adapt to mobile and desktop screens.</p>
     </div>
+
   </div>
+
 </section>
 
+<!-- PROJECTS -->
+
 <section id="projects">
+
   <h2 class="heading">My <span>Projects</span></h2>
 
   <div class="projects">
+
     <div class="card">
+      <div class="project-number">01</div>
       <h3>My First Website</h3>
-      <p>My first step into the world of web development.</p>
+      <p>My first step into the world of website development.</p>
     </div>
 
     <div class="card">
-      <h3>Creative Website</h3>
-      <p>A modern website design built with HTML and CSS.</p>
+      <div class="project-number">02</div>
+      <h3>Portfolio Website</h3>
+      <p>A personal portfolio showcasing my learning journey and skills.</p>
     </div>
 
     <div class="card">
+      <div class="project-number">03</div>
       <h3>Upcoming Projects</h3>
-      <p>More creative projects coming soon.</p>
+      <p>Exploring new ideas and building more creative websites.</p>
     </div>
+
   </div>
+
 </section>
+
+<!-- CONTACT -->
 
 <section class="contact" id="contact">
+
   <h2 class="heading">Let's <span>Connect</span></h2>
 
-  <p>Have an idea or project? Let's create something amazing.</p>
+  <p>
+    Have a project idea or want to work together?
+    Feel free to contact me.
+  </p>
 
-  <a href="mailto:your-email@example.com" class="btn">
-    Email Me
+  <p>
+    Email:
+    <a class="email" href="mailto:rajvashisth009@gmail.com">
+      rajvashisth009@gmail.com
+    </a>
+  </p>
+
+  <a class="btn" href="mailto:rajvashisth009@gmail.com">
+    Send Me an Email
   </a>
+
 </section>
 
+<!-- FOOTER -->
+
 <footer>
-  <p>© 2026 MyPortfolio. All Rights Reserved.</p>
-  <p>Designed with passion.</p>
+  <p>© 2026 <span>Raj Developer</span>. All Rights Reserved.</p>
+  <p>Designed and built by Raj Vashisth.</p>
 </footer>
 
 </body>
